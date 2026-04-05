@@ -1,0 +1,644 @@
+{
+    "products": [
+        {
+            "id": "2",
+            "name": "Glock 19 (9mm)",
+            "category": "Firearms",
+            "description": "Popular semi-automatic pistol, reliable and easy to conceal. Comes with two magazines.",
+            "image_url": "images\/glock_19.png",
+            "price_btc": "0.03032167 BTC",
+            "price_usd": "3500 USD",
+            "status": "Available"
+        },
+        {
+            "id": "22",
+            "name": "AK-47 Assault Rifle",
+            "category": "Firearms",
+            "description": "Robust and widely recognized assault rifle. Ideal for sustained combat. Includes 30-round magazine.",
+            "image_url": "images\/img_6883a6e82550c3.35271703.jpg",
+            "price_btc": "0.09099654 BTC",
+            "price_usd": "10500 USD",
+            "status": "Available"
+        },
+        {
+            "id": "23",
+            "name": "Silenced .22 Pistol",
+            "category": "Firearms",
+            "description": "Compact .22 caliber pistol with an attached suppressor for discreet operations. Low recoil.",
+            "image_url": "images\/silenced_22.png",
+            "price_btc": "0.01818843 BTC",
+            "price_usd": "2100 USD",
+            "status": "Available"
+        },
+        {
+            "id": "51",
+            "name": "AR-15 Rifle",
+            "category": "Firearms",
+            "description": "Versatile semi-automatic rifle, highly customizable. Standard NATO caliber.",
+            "image_url": "images\/img_6883a8dbf2e064.15476289.jpeg",
+            "price_btc": "0.06060081 BTC",
+            "price_usd": "7000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "52",
+            "name": "Desert Eagle (.50 AE)",
+            "category": "Firearms",
+            "description": "High-caliber, gas-operated pistol known for its intimidating presence and stopping power.",
+            "image_url": "images\/desert_eagle.png",
+            "price_btc": "0.04236885 BTC",
+            "price_usd": "4900 USD",
+            "status": "Available"
+        },
+        {
+            "id": "58",
+            "name": "Remington 870 Shotgun",
+            "category": "Firearms",
+            "description": "Reliable pump-action shotgun, perfect for close-quarters combat or home defense. Various gauges available.",
+            "image_url": "images\/img_6883aa542ccd75.12002678.jpg",
+            "price_btc": "0.03627726 BTC",
+            "price_usd": "4200 USD",
+            "status": "Available"
+        },
+        {
+            "id": "59",
+            "name": "MP5 Submachine Gun",
+            "category": "Firearms",
+            "description": "Compact and accurate submachine gun, favored by special forces. High rate of fire.",
+            "image_url": "images\/img_6883aaa5694639.34788700.jpg",
+            "price_btc": "0.07256142 BTC",
+            "price_usd": "8400 USD",
+            "status": "Available"
+        },
+        {
+            "id": "60",
+            "name": "Dragunov SVD Sniper Rifle",
+            "category": "Firearms",
+            "description": "Long-range precision sniper rifle, known for its accuracy and reliability in harsh conditions.",
+            "image_url": "images\/img_6883ab0a6f6c60.43768603.jpeg",
+            "price_btc": "0.12093883 BTC",
+            "price_usd": "14000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "68",
+            "name": "FN SCAR-H (7.62x51mm)",
+            "category": "Firearms",
+            "description": "Modular assault rifle known for its reliability and power. Ideal for diverse combat scenarios.",
+            "image_url": "images\/img_6883ab8f637217.27646222.jpg",
+            "price_btc": "0.10881769 BTC",
+            "price_usd": "12600 USD",
+            "status": "Available"
+        },
+        {
+            "id": "69",
+            "name": "Beretta 92FS (9mm)",
+            "category": "Firearms",
+            "description": "Classic semi-automatic pistol, widely used by military and law enforcement. Excellent ergonomics.",
+            "image_url": "images\/img_6883abfe2711d6.72843550.jpg",
+            "price_btc": "0.02418108 BTC",
+            "price_usd": "2800 USD",
+            "status": "Available"
+        },
+        {
+            "id": "70",
+            "name": "M4 Carbine (5.56x45mm)",
+            "category": "Firearms",
+            "description": "Standard issue carbine for many modern armies. Lightweight and highly effective in various environments.",
+            "image_url": "images\/img_6883ad615ac304.27109188.jpeg",
+            "price_btc": "0.07855256 BTC",
+            "price_usd": "9100 USD",
+            "status": "Available"
+        },
+        {
+            "id": "71",
+            "name": "Five-seveN Pistol (5.7x28mm)",
+            "category": "Firearms",
+            "description": "Unique pistol known for its high-velocity, armor-piercing rounds. Low recoil, high capacity.",
+            "image_url": "images\/img_6883ae13708480.11980146.jpg",
+            "price_btc": "0.03625503 BTC",
+            "price_usd": "4200 USD",
+            "status": "Available"
+        },
+        {
+            "id": "24",
+            "name": "Hand Grenade (Fragmentation)",
+            "category": "Explosives",
+            "description": "Standard fragmentation grenade for area denial or offensive use. Military-grade.",
+            "image_url": "images\/img_6883af2ad13028.11946814.jpg",
+            "price_btc": "0.01208324 BTC",
+            "price_usd": "1400 USD",
+            "status": "Available"
+        },
+        {
+            "id": "25",
+            "name": "C4 Plastic Explosive (1kg)",
+            "category": "Explosives",
+            "description": "One kilogram block of C4 plastic explosive. Highly stable and powerful. Detonator sold separately.",
+            "image_url": "images\/img_6883b0053182f5.08979898.jpg",
+            "price_btc": "0.04842531 BTC",
+            "price_usd": "5600 USD",
+            "status": "Available"
+        },
+        {
+            "id": "53",
+            "name": "Dynamite Sticks (Box of 10)",
+            "category": "Explosives",
+            "description": "Classic explosive sticks for demolition and mining. Comes in a box of ten.",
+            "image_url": "images\/img_6883b0d899bde8.75457444.jpg",
+            "price_btc": "0.02421245 BTC",
+            "price_usd": "2800 USD",
+            "status": "Available"
+        },
+        {
+            "id": "61",
+            "name": "Semtex (500g)",
+            "category": "Explosives",
+            "description": "Highly potent plastic explosive, known for its versatility and ease of use in various environments.",
+            "image_url": "images\/img_6883b14065aee0.29984264.jpg",
+            "price_btc": "0.03631867 BTC",
+            "price_usd": "4200 USD",
+            "status": "Available"
+        },
+        {
+            "id": "72",
+            "name": "Timed Detonators (Pack of 5)",
+            "category": "Explosives",
+            "description": "Reliable electronic timed detonators with adjustable delays, compatible with C4 and Semtex.",
+            "image_url": "images\/img_6883b27617cd88.39928810.jpg",
+            "price_btc": "0.00907347 BTC",
+            "price_usd": "1050 USD",
+            "status": "Available"
+        },
+        {
+            "id": "73",
+            "name": "Anti-Personnel Mine (Claymore type)",
+            "category": "Explosives",
+            "description": "Directional fragmentation mine, ideal for perimeter defense or ambushes.",
+            "image_url": "images\/img_6883b36e780613.45451271.jpg",
+            "price_btc": "0.05444787 BTC",
+            "price_usd": "6300 USD",
+            "status": "Available"
+        },
+        {
+            "id": "68797500620af",
+            "name": "Cocaine (High Purity)",
+            "category": "Drugs",
+            "description": "Premium grade cocaine, sourced directly for maximum purity and effect.",
+            "image_url": "images\/img_6883b558948711.45423842.jpg",
+            "price_btc": "0.00008634 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "26",
+            "name": "Heroin (Afghan White)",
+            "category": "Drugs",
+            "description": "Pure Afghan White Heroin. Uncut and potent, for experienced users.",
+            "image_url": "images\/img_6883b5f10d67c7.33003757.jpg",
+            "price_btc": "0.00008621 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "27",
+            "name": "MDMA (Ecstasy Pills)",
+            "category": "Drugs",
+            "description": "High-quality MDMA pills. Consistent dosage and strong effects. Available in packs of 10.",
+            "image_url": "images\/img_6883b6e4e0baf7.01499088.jpg",
+            "price_btc": "0.00008620 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "28",
+            "name": "LSD (Blotter Sheets)",
+            "category": "Drugs",
+            "description": "Potent LSD blotter sheets, each containing 100 hits. For profound psychedelic experiences.",
+            "image_url": "images\/img_6883b75d39e9d1.73277334.jpg",
+            "price_btc": "0.00008617 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "29",
+            "name": "Cannabis (High-Grade Buds)",
+            "category": "Drugs",
+            "description": "Top-shelf cannabis flower, various strains available. Guaranteed potency and aroma.",
+            "image_url": "images\/img_6883b80d134e40.73982678.jpg",
+            "price_btc": "0.00008614 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "54",
+            "name": "Methamphetamine (Crystal Meth)",
+            "category": "Drugs",
+            "description": "High-purity crystal methamphetamine. Provides intense euphoria and stimulant effects.",
+            "image_url": "images\/crystal_meth.png",
+            "price_btc": "0.00008612 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "55",
+            "name": "Xanax (Alprazolam) Pills",
+            "category": "Drugs",
+            "description": "Pharmaceutical grade Xanax pills, for anxiety and panic disorders. Bulk quantities available.",
+            "image_url": "images\/img_6883b906e885f8.12806495.jpg",
+            "price_btc": "0.00008609 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "62",
+            "name": "Ketamine (Powder)",
+            "category": "Drugs",
+            "description": "Pure ketamine powder, suitable for various uses. Available in sealed bags.",
+            "image_url": "images\/img_6883b976cd14c1.47565140.jpg",
+            "price_btc": "0.00008608 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "63",
+            "name": "OxyContin (Pills)",
+            "category": "Drugs",
+            "description": "Genuine OxyContin pills, controlled release opioid painkiller. High demand.",
+            "image_url": "images\/img_6883b9b26b6b20.50200743.jpg",
+            "price_btc": "0.00008608 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "64",
+            "name": "Psilocybin (Magic Mushrooms)",
+            "category": "Drugs",
+            "description": "Dried magic mushrooms containing psilocybin. For spiritual or recreational use.",
+            "image_url": "images\/img_6883ba2809f791.85923150.jpg",
+            "price_btc": "0.00008606 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "74",
+            "name": "Fentanyl (Powder)",
+            "category": "Drugs",
+            "description": "Extremely potent synthetic opioid. Sold in very small, measured quantities. Highly dangerous.",
+            "image_url": "images\/img_6883bb0d102832.35427284.jpg",
+            "price_btc": "0.00008603 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "75",
+            "name": "Adderall (Pills)",
+            "category": "Drugs",
+            "description": "Prescription stimulant pills. Used for ADHD or cognitive enhancement. Bulk packs available.",
+            "image_url": "images\/img_6883bb7d3ea670.26913903.png",
+            "price_btc": "0.00008601 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "76",
+            "name": "PCP (Angel Dust)",
+            "category": "Drugs",
+            "description": "Phencyclidine powder, a dissociative hallucinogen. For advanced users only.",
+            "image_url": "images\/img_6883bc9dc20e48.16347900.png",
+            "price_btc": "0.00008601 BTC",
+            "price_usd": "10 USD",
+            "status": "Available"
+        },
+        {
+            "id": "46",
+            "name": "DDoS Attack for Hire (1 Hour)",
+            "category": "Hacker Services",
+            "description": "Launch a distributed denial-of-service attack against any target for one hour. Guaranteed uptime.",
+            "image_url": "images\/img_68862632314856.58360727.png",
+            "price_btc": "0.00592342 BTC",
+            "price_usd": "700 USD",
+            "status": "Available"
+        },
+        {
+            "id": "47",
+            "name": "Social Media Account Hacking",
+            "category": "Hacker Services",
+            "description": "Gain unauthorized access to any major social media account. Password and access details provided.",
+            "image_url": "images\/img_6886269f23d443.31134225.jpeg",
+            "price_btc": "0.00296171 BTC",
+            "price_usd": "350 USD",
+            "status": "Available"
+        },
+        {
+            "id": "48",
+            "name": "Email Account Compromise",
+            "category": "Hacker Services",
+            "description": "Access to target's email inbox, including stored passwords and contacts. Discreet and effective.",
+            "image_url": "images\/img_68862753cc7886.42909856.png",
+            "price_btc": "0.00177674 BTC",
+            "price_usd": "210 USD",
+            "status": "Available"
+        },
+        {
+            "id": "49",
+            "name": "Custom Malware Development",
+            "category": "Hacker Services",
+            "description": "Tailor-made malware for specific objectives: data exfiltration, system destruction, or remote control.",
+            "image_url": "images\/img_688627d27289c7.94617263.png",
+            "price_btc": "0.00126886 BTC",
+            "price_usd": "150 USD",
+            "status": "Available"
+        },
+        {
+            "id": "50",
+            "name": "Website Defacement",
+            "category": "Hacker Services",
+            "description": "Modify or deface a target website's content. Send a message with impact.",
+            "image_url": "images\/img_6886281860fbe9.30175118.jpg",
+            "price_btc": "0.00473709 BTC",
+            "price_usd": "560 USD",
+            "status": "Available"
+        },
+        {
+            "id": "56",
+            "name": "Credit Card Dumps (Fullz)",
+            "category": "Hacker Services",
+            "description": "Fresh credit card details (card number, expiry, CVV, holder name, address). Sold in batches.",
+            "image_url": "images\/img_6886288cd07749.05220073.png",
+            "price_btc": "0.02537921 BTC",
+            "price_usd": "3000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "57",
+            "name": "SQL Injection Exploits",
+            "category": "Hacker Services",
+            "description": "SQL injection exploits for popular CMS platforms. Gain access to databases.",
+            "image_url": "images\/img_68862934551139.45516305.jpg",
+            "price_btc": "0.01184273 BTC",
+            "price_usd": "1400 USD",
+            "status": "Available"
+        },
+        {
+            "id": "65",
+            "name": "Corporate Network Penetration",
+            "category": "Hacker Services",
+            "description": "Gain covert access to target corporate networks. Data exfiltration or system disruption.",
+            "image_url": "images\/img_68862a3075e0f8.46484879.png",
+            "price_btc": "0.01268939 BTC",
+            "price_usd": "1500 USD",
+            "status": "Available"
+        },
+        {
+            "id": "66",
+            "name": "Mobile Phone Cloning\/Spoofing",
+            "category": "Hacker Services",
+            "description": "Create a clone of a target mobile phone or spoof their number for calls\/texts.",
+            "image_url": "images\/img_68862b38057db9.41924945.jpg",
+            "price_btc": "0.02368686 BTC",
+            "price_usd": "2800 USD",
+            "status": "Available"
+        },
+        {
+            "id": "67",
+            "name": "ATM Skimming Devices",
+            "category": "Hacker Services",
+            "description": "Ready-to-deploy ATM skimming devices for capturing card data and PINs. Easy installation.",
+            "image_url": "images\/img_68862c41d76de2.36267412.png",
+            "price_btc": "0.01776875 BTC",
+            "price_usd": "2100 USD",
+            "status": "Available"
+        },
+        {
+            "id": "77",
+            "name": "Ransomware Kit",
+            "category": "Hacker Services",
+            "description": "A complete ransomware kit, customizable to encrypt target systems for cryptocurrency ransom.",
+            "image_url": "images\/img_68862d51e5a666.43418275.png",
+            "price_btc": "0.04146147 BTC",
+            "price_usd": "4900 USD",
+            "status": "Available"
+        },
+        {
+            "id": "78",
+            "name": "Phishing Kit (Advanced)",
+            "category": "Hacker Services",
+            "description": "Sophisticated phishing kit with templates for major services, designed to steal credentials.",
+            "image_url": "images\/img_68862e48891908.19760763.png",
+            "price_btc": "0.00888400 BTC",
+            "price_usd": "1050 USD",
+            "status": "Available"
+        },
+        {
+            "id": "79",
+            "name": "Cryptojacking Script",
+            "category": "Hacker Services",
+            "description": "Script to secretly use target CPU\/GPU for cryptocurrency mining. Undetectable.",
+            "image_url": "images\/img_68863367cbd3d9.61457112.png",
+            "price_btc": "0.00414467 BTC",
+            "price_usd": "490 USD",
+            "status": "Available"
+        },
+        {
+            "id": "9",
+            "name": "Qualified Target Elimination (Q.T.L)",
+            "category": "Assassination Services",
+            "description": "Precise and discreet elimination of specified targets. Guaranteed success, no traces left.",
+            "image_url": "images\/qtl_services.png",
+            "price_btc": "2.0 BTC - 10.0 BTC",
+            "price_usd": "140000 USD - 700000 USD",
+            "status": "Active"
+        },
+        {
+            "id": "10",
+            "name": "Human Kidnapping Services",
+            "category": "Kidnapping Services",
+            "description": "Professional abduction and secure holding of individuals for ransom, retrieval, or leverage.",
+            "image_url": "images\/hk_services.png",
+            "price_btc": "1.0 BTC - 5.0 BTC",
+            "price_usd": "70000 USD - 350000 USD",
+            "status": "Active"
+        },
+        {
+            "id": "82",
+            "name": "Child Abduction (Discreet)",
+            "category": "Kidnapping Services",
+            "description": "Highly sensitive service for discreet child abduction, for custody disputes or other specific needs.",
+            "image_url": "images\/img_688635d4819f45.98300994.jpg",
+            "price_btc": "0.04225221 BTC",
+            "price_usd": "5000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "11",
+            "name": "Arson Services (Property Incineration)",
+            "category": "Destruction Services",
+            "description": "Discreet and efficient property burning for insurance fraud, evidence destruction, or revenge.",
+            "image_url": "images\/house_burning.png",
+            "price_btc": "0.80 BTC",
+            "price_usd": "56,000 USD",
+            "status": "Active"
+        },
+        {
+            "id": "12",
+            "name": "Advanced Surveillance & Espionage",
+            "category": "Information Services",
+            "description": "Comprehensive intelligence gathering on individuals or organizations. Includes physical and digital monitoring.",
+            "image_url": "images\/spy_services.png",
+            "price_btc": "0.03 BTC\/hour",
+            "price_usd": "2,100 USD\/hour",
+            "status": "Active"
+        },
+        {
+            "id": "18",
+            "name": "Deep Background Checks & Data Acquisition",
+            "category": "Information Services",
+            "description": "Acquisition of sensitive personal data, financial records, and criminal histories on any target.",
+            "image_url": "images\/info_gathering.png",
+            "price_btc": "0.01 BTC - 0.5 BTC",
+            "price_usd": "700 USD - 35,000 USD",
+            "status": "Active"
+        },
+        {
+            "id": "1",
+            "name": "Illicit Human Experimentation Data",
+            "category": "Research & Data",
+            "description": "Exclusive access to highly sensitive data from unethical human experiments and neurological research.",
+            "image_url": "images\/brain_studies.png",
+            "price_btc": "0.50 BTC",
+            "price_usd": "35,000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "5",
+            "name": "Stolen Luxury Vehicles (Untraceable)",
+            "category": "Vehicles",
+            "description": "High-end luxury cars, meticulously cleaned of tracking devices and ready for new ownership.",
+            "image_url": "images\/stolen_cars.png",
+            "price_btc": "5.00 BTC",
+            "price_usd": "350,000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "6",
+            "name": "Forged Travel Visas",
+            "category": "Documents",
+            "description": "High-quality forged visas for seamless entry into various countries, with minimal risk of detection.",
+            "image_url": "images\/stolen_visas.png",
+            "price_btc": "0.20 BTC",
+            "price_usd": "14,000 USD",
+            "status": "Available"
+        },
+        {
+            "id": "7",
+            "name": "Premium Counterfeit IDs (Passports\/Drivers Licenses)",
+            "category": "Documents",
+            "description": "Flawless counterfeit identification documents, including passports and driver's licenses, for new identities.",
+            "image_url": "images\/fake_ids.png",
+            "price_btc": "0.02 BTC",
+            "price_usd": "1,400 USD",
+            "status": "Available"
+        },
+        {
+            "id": "8",
+            "name": "High-Grade Counterfeit Currency",
+            "category": "Counterfeit Goods",
+            "description": "Undetectable counterfeit banknotes of major currencies (USD, EUR, GBP). Available in bulk.",
+            "image_url": "images\/fake_money.png",
+            "price_btc": "0.005 BTC",
+            "price_usd": "350 USD (for 1000 USD equivalent)",
+            "status": "Available"
+        },
+        {
+            "id": "88",
+            "name": "Replica Luxury Watches (Exact Copies)",
+            "category": "Counterfeit Goods",
+            "description": "Perfect replica luxury watches (Rolex, Patek Philippe, etc.), indistinguishable from originals.",
+            "image_url": "images\/img_688637bed10146.14074440.png",
+            "price_btc": "0.02364545 BTC",
+            "price_usd": "2800 USD",
+            "status": "Available"
+        },
+        {
+            "id": "13",
+            "name": "Stolen Latest Model Smartphones",
+            "category": "Electronics",
+            "description": "Brand new, untracked smartphones (e.g., latest iPhone\/Samsung models) ready for immediate use.",
+            "image_url": "images\/stolen_phones.png",
+            "price_btc": "0.08 BTC",
+            "price_usd": "5,600 USD",
+            "status": "Available"
+        },
+        {
+            "id": "89",
+            "name": "GPS Tracking Devices (Undetectable)",
+            "category": "Electronics",
+            "description": "Miniature, long-range GPS trackers with extended battery life. Designed for covert placement.",
+            "image_url": "images\/img_6886392eaaab42.66803952.png",
+            "price_btc": "0.00590897 BTC",
+            "price_usd": "700 USD",
+            "status": "Available"
+        },
+        {
+            "id": "14",
+            "name": "Human Trafficking (Tailored Supply)",
+            "category": "Illicit Trafficking",
+            "description": "Discreet human trafficking services, tailored to specific requirements for labor, exploitation, or relocation.",
+            "image_url": "images\/human_trafficking.png",
+            "price_btc": "Negotiable",
+            "price_usd": "Quote upon request",
+            "status": "Active"
+        },
+        {
+            "id": "15",
+            "name": "Organ Trafficking (On-Demand Sourcing)",
+            "category": "Illicit Trafficking",
+            "description": "Sourcing of human organs for transplant or research. Untraceable and ethically ambiguous.",
+            "image_url": "images\/organ_trafficking.png",
+            "price_btc": "Negotiable",
+            "price_usd": "Quote upon request",
+            "status": "Active"
+        },
+        {
+            "id": "90",
+            "name": "Illegal Arms Smuggling Routes",
+            "category": "Illicit Trafficking",
+            "description": "Detailed and secure routes for international arms smuggling. Includes contacts and logistics.",
+            "image_url": "images\/img_68863a7540d224.98065339.png",
+            "price_btc": "0.02111059 BTC",
+            "price_usd": "2500 USD",
+            "status": "Available"
+        },
+        {
+            "id": "16",
+            "name": "Large-Scale Data Breaches & Databases",
+            "category": "Digital Assets",
+            "description": "Vast collections of leaked personal, financial, and corporate data from recent breaches.",
+            "image_url": "images\/leaked_data.png",
+            "price_btc": "0.001 BTC - 10 BTC+",
+            "price_usd": "70 USD - 700,000 USD+",
+            "status": "Available"
+        },
+        {
+            "id": "17",
+            "name": "Stolen Luxury Goods & Collectibles",
+            "category": "Stolen Goods",
+            "description": "High-value stolen items including jewelry, watches, and rare collectibles. Inventory changes frequently.",
+            "image_url": "images\/stolen_things.png",
+            "price_btc": "Varies",
+            "price_usd": "Varies by item",
+            "status": "Available"
+        },
+        {
+            "id": "92",
+            "name": "Stolen Museum Artifacts",
+            "category": "Stolen Goods",
+            "description": "Rare and historical artifacts, discreetly removed from museums and private collections. Authentication available.",
+            "image_url": "images\/img_68863bb98d51d0.62404773.jpg",
+            "price_btc": "0.12669133 BTC",
+            "price_usd": "15000 USD",
+            "status": "Available"
+        }
+    ]
+}
